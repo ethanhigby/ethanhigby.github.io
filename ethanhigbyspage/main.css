@@ -9,7 +9,7 @@
 
 
 body {
-  background-color: #ff0000;
+  background-color: #fffafa;
   margin-left: 35px;
   margin-right: 35px;
   background-image: url"paper.gif";
@@ -48,7 +48,7 @@ img {
 
 
 p {
-  color:rgb(10, 2, 255);
+  color:rgb(0, 0, 0);
   font-size: 20px;
     font-family: "Roboto flex", sans-serif;
   font-weight: 250;
